@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>Technique Easy Education</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<header>
+  <h1>Technique Easy Education</h1>
+  <p>বাংলাদেশের আধুনিক অনলাইন শিক্ষা প্রতিষ্ঠান</p>
+  <nav>
+    <a href="#home">হোম</a>
+    <a href="#about">আমাদের সম্পর্কে</a>
+    <a href="#courses">কোর্স</a>
+    <a href="#contact">যোগাযোগ</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div>
+    <h2>শিক্ষা হোক সহজ ও ডিজিটাল</h2>
+    <p>
+      আমাদের বইয়ের ভিতরে QR কোড আছে। স্ক্যান করলেই ভিডিও ক্লাস।
+    </p>
+    <a class="btn" href="#courses">কোর্স দেখুন</a>
+  </div>
+  <img src="img.jpg" alt="Education Image">
+</section>
+
+<section id="about" class="section">
+  <h3>আমাদের সম্পর্কে</h3>
+  <p>
+    Technique Easy Education গরিব ও মেধাবী শিক্ষার্থীদের জন্য
+    সহজ ভাষায় পড়াশোনা নিশ্চিত করে।
+  </p>
+</section>
+
+<section id="courses" class="section">
+  <h3>আমাদের কোর্স</h3>
+  <ul>
+    <li>SSC (৯ম–১০ম)</li>
+    <li>MS Word / Excel</li>
+    <li>Data Entry</li>
+    <li>Digital Marketing</li>
+  </ul>
+</section>
+
+<section id="contact" class="section">
+  <h3>যোগাযোগ</h3>
+  <form onsubmit="event.preventDefault(); alert('ধন্যবাদ!');">
+    <input type="text" placeholder="নাম" required>
+    <input type="email" placeholder="ইমেইল" required>
+    <textarea placeholder="বার্তা"></textarea>
+    <button type="submit" class="btn">পাঠান</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Technique Easy Education</p>
+</footer>
+
+</body>
+</html>
